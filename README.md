@@ -1,12 +1,5 @@
 `Huggingface: https://huggingface.co/chinmaykamjith001/harp-1`
 
----
-license: other
-base_model: facebook/dinov3-vith16plus-pretrain-lvd1689m
-library_name: pytorch
-pipeline_tag: image-classification
-tags: [robotics, human-robot-interaction, safety, hazard, regression]
----
 # HARP-1 (Hazard-Aware Risk Predictor)
 
 ![HARP-1 vs human danger ratings](harp1_results.png)
