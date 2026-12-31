@@ -1,4 +1,4 @@
-`Huggingface: https://huggingface.co/chinmaykamjith001/harp-1`
+**Huggingface: [HARP-1](https://huggingface.co/chinmaykamjith001/harp-1)**
 
 # HARP-1 (Hazard-Aware Risk Predictor)
 
