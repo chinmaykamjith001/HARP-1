@@ -1,3 +1,5 @@
+`Huggingface: https://huggingface.co/chinmaykamjith001/harp-1`
+
 ---
 license: other
 base_model: facebook/dinov3-vith16plus-pretrain-lvd1689m
